@@ -1,0 +1,69 @@
+// Created by Crowbar 0.74
+version 1
+nodes
+  0 "ValveBiped.Bip01_Pelvis" -1
+  1 "ValveBiped.Bip01_Spine" 0
+  2 "ValveBiped.Bip01_Spine1" 1
+  3 "ValveBiped.Bip01_Spine2" 2
+  4 "ValveBiped.Bip01_Spine4" 3
+  5 "ValveBiped.Bip01_Neck1" 4
+  6 "ValveBiped.Bip01_Head1" 5
+  7 "ValveBiped.Bip01_L_Clavicle" 4
+  8 "ValveBiped.Bip01_L_UpperArm" 7
+  9 "ValveBiped.Bip01_L_Forearm" 8
+  10 "ValveBiped.Bip01_L_Hand" 9
+  11 "ValveBiped.Bip01_L_Finger4" 10
+  12 "ValveBiped.Bip01_L_Finger41" 11
+  13 "ValveBiped.Bip01_L_Finger42" 12
+  14 "ValveBiped.Bip01_L_Finger3" 10
+  15 "ValveBiped.Bip01_L_Finger31" 14
+  16 "ValveBiped.Bip01_L_Finger32" 15
+  17 "ValveBiped.Bip01_L_Finger2" 10
+  18 "ValveBiped.Bip01_L_Finger21" 17
+  19 "ValveBiped.Bip01_L_Finger22" 18
+  20 "ValveBiped.Bip01_L_Finger1" 10
+  21 "ValveBiped.Bip01_L_Finger11" 20
+  22 "ValveBiped.Bip01_L_Finger12" 21
+  23 "ValveBiped.Bip01_L_Finger0" 10
+  24 "ValveBiped.Bip01_L_Finger01" 23
+  25 "ValveBiped.Bip01_L_Finger02" 24
+  26 "ValveBiped.Bip01_L_Ulna" 9
+  27 "ValveBiped.Bip01_L_Wrist" 9
+  28 "ValveBiped.Bip01_L_Bicep" 8
+  29 "ValveBiped.Bip01_L_Elbow" 8
+  30 "ValveBiped.Bip01_R_Clavicle" 4
+  31 "ValveBiped.Bip01_R_UpperArm" 30
+  32 "ValveBiped.Bip01_R_Forearm" 31
+  33 "ValveBiped.Bip01_R_Hand" 32
+  34 "ValveBiped.Bip01_R_Finger4" 33
+  35 "ValveBiped.Bip01_R_Finger41" 34
+  36 "ValveBiped.Bip01_R_Finger42" 35
+  37 "ValveBiped.Bip01_R_Finger3" 33
+  38 "ValveBiped.Bip01_R_Finger31" 37
+  39 "ValveBiped.Bip01_R_Finger32" 38
+  40 "ValveBiped.Bip01_R_Finger2" 33
+  41 "ValveBiped.Bip01_R_Finger21" 40
+  42 "ValveBiped.Bip01_R_Finger22" 41
+  43 "ValveBiped.Bip01_R_Finger1" 33
+  44 "ValveBiped.Bip01_R_Finger11" 43
+  45 "ValveBiped.Bip01_R_Finger12" 44
+  46 "ValveBiped.Bip01_R_Finger0" 33
+  47 "ValveBiped.Bip01_R_Finger01" 46
+  48 "ValveBiped.Bip01_R_Finger02" 47
+  49 "ValveBiped.Bip01_R_Ulna" 32
+  50 "ValveBiped.Bip01_R_Wrist" 32
+  51 "ValveBiped.Bip01_R_Elbow" 31
+  52 "ValveBiped.Bip01_R_Bicep" 31
+  53 "ValveBiped.Bip01_L_Thigh" 0
+  54 "ValveBiped.Bip01_L_Calf" 53
+  55 "ValveBiped.Bip01_L_Foot" 54
+  56 "ValveBiped.Bip01_L_Toe0" 55
+  57 "ValveBiped.Bip01_R_Thigh" 0
+  58 "ValveBiped.Bip01_R_Calf" 57
+  59 "ValveBiped.Bip01_R_Foot" 58
+  60 "ValveBiped.Bip01_R_Toe0" 59
+end
+skeleton
+  time 0
+    0 0.000000 0.000000 0.000000 0.000000 0.000000 -1.570796
+end
